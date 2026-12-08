@@ -4,8 +4,8 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#101a22">
-    <meta name="description" content="Solve color-and-position light puzzles across three levels of Light Sequences.">
-    <title>Light Sequences — Levels 1–3</title>
+    <meta name="description" content="Solve color-and-position light puzzles across five levels of Light Sequences.">
+    <title>Light Sequences — Levels 1–5</title>
     <link rel="stylesheet" href="style.css">
     <script src="main.js" defer></script>
   </head>
@@ -535,6 +535,258 @@
             <p class="panel-kicker">PATTERN COMPLETE</p>
             <h3 id="level-three-result-title">Advanced challenge solved!</h3>
             <p class="level-three-result-summary">All five lamps are lit.</p>
+          </div>
+          <a class="level-four-link" href="#level-four">Level 4 unlocked <span aria-hidden="true">→</span></a>
+        </div>
+      </section>
+
+      <section class="level-four-section" id="level-four" aria-labelledby="level-four-title" hidden>
+        <div class="level-four-heading">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-line"></span> LEVEL 04 <span class="heading-divider">/</span> EXPERT CHALLENGE</p>
+            <h2 id="level-four-title">Navigate the <span>Obsidian Vault.</span></h2>
+          </div>
+          <p>Route through four switches, seven lamps, and blocked laser lanes. Find every clue before the timer expires.</p>
+        </div>
+
+        <div class="level-four-layout">
+          <div class="expert-board">
+            <div class="expert-board-heading">
+              <span><span class="board-status-dot"></span> OBSIDIAN VAULT</span>
+              <span>7 LAMPS · 4 SWITCHES · 3 BARRIERS</span>
+            </div>
+            <div class="expert-grid" role="group" aria-label="Level 4 vault grid. Use arrow keys to navigate one tile at a time. Lasers block the middle passage. Activate focused switches and lamps with Enter or Space.">
+              <button class="expert-cell expert-lamp expert-lamp-amber" type="button" data-lamp="amber" data-order="1" data-row="1" data-column="1" aria-label="Amber lamp, sequence position 1" aria-pressed="false" aria-disabled="true" tabindex="-1">
+                <span class="expert-lamp-icon" aria-hidden="true"></span><strong>AMBER</strong><span class="expert-lamp-number">01</span><span class="expert-lamp-state">OFF</span>
+              </button>
+              <button class="expert-cell expert-lamp expert-lamp-cyan" type="button" data-lamp="cyan" data-order="2" data-row="1" data-column="2" aria-label="Cyan lamp, sequence position 2" aria-pressed="false" aria-disabled="true" tabindex="-1">
+                <span class="expert-lamp-icon" aria-hidden="true"></span><strong>CYAN</strong><span class="expert-lamp-number">02</span><span class="expert-lamp-state">OFF</span>
+              </button>
+              <button class="expert-cell expert-lamp expert-lamp-rose" type="button" data-lamp="rose" data-order="3" data-row="1" data-column="3" aria-label="Rose lamp, sequence position 3" aria-pressed="false" aria-disabled="true" tabindex="-1">
+                <span class="expert-lamp-icon" aria-hidden="true"></span><strong>ROSE</strong><span class="expert-lamp-number">03</span><span class="expert-lamp-state">OFF</span>
+              </button>
+              <button class="expert-cell expert-lamp expert-lamp-jade" type="button" data-lamp="jade" data-order="4" data-row="1" data-column="4" aria-label="Jade lamp, sequence position 4" aria-pressed="false" aria-disabled="true" tabindex="-1">
+                <span class="expert-lamp-icon" aria-hidden="true"></span><strong>JADE</strong><span class="expert-lamp-number">04</span><span class="expert-lamp-state">OFF</span>
+              </button>
+              <button class="expert-cell expert-lamp expert-lamp-violet" type="button" data-lamp="violet" data-order="5" data-row="1" data-column="5" aria-label="Violet lamp, sequence position 5" aria-pressed="false" aria-disabled="true" tabindex="-1">
+                <span class="expert-lamp-icon" aria-hidden="true"></span><strong>VIOLET</strong><span class="expert-lamp-number">05</span><span class="expert-lamp-state">OFF</span>
+              </button>
+              <button class="expert-cell expert-lamp expert-lamp-cobalt" type="button" data-lamp="cobalt" data-order="6" data-row="1" data-column="6" aria-label="Cobalt lamp, sequence position 6" aria-pressed="false" aria-disabled="true" tabindex="-1">
+                <span class="expert-lamp-icon" aria-hidden="true"></span><strong>COBALT</strong><span class="expert-lamp-number">06</span><span class="expert-lamp-state">OFF</span>
+              </button>
+              <button class="expert-cell expert-lamp expert-lamp-exit" type="button" data-lamp="exit" data-order="7" data-row="1" data-column="7" aria-label="Exit lamp, sequence position 7" aria-pressed="false" aria-disabled="true" tabindex="-1">
+                <span class="expert-lamp-icon" aria-hidden="true"></span><strong>EXIT</strong><span class="expert-lamp-number">07</span><span class="expert-lamp-state">OFF</span>
+              </button>
+
+              <button class="expert-cell expert-floor expert-floor-top-one" type="button" data-row="2" data-column="1" aria-label="Walkway, row 2 column 1" tabindex="-1"></button>
+              <div class="expert-obstacle expert-obstacle-one" data-row="2" data-column="2" role="img" aria-label="Blocked laser barrier, row 2 column 2"><span>LASER</span></div>
+              <button class="expert-cell expert-floor expert-floor-top-three" type="button" data-row="2" data-column="3" aria-label="Walkway, row 2 column 3" tabindex="-1"></button>
+              <div class="expert-obstacle expert-obstacle-two" data-row="2" data-column="4" role="img" aria-label="Blocked laser barrier, row 2 column 4"><span>LASER</span></div>
+              <button class="expert-cell expert-floor expert-floor-top-five" type="button" data-row="2" data-column="5" aria-label="Walkway, row 2 column 5" tabindex="-1"></button>
+              <div class="expert-obstacle expert-obstacle-three" data-row="2" data-column="6" role="img" aria-label="Blocked laser barrier, row 2 column 6"><span>LASER</span></div>
+              <button class="expert-cell expert-floor expert-floor-top-seven" type="button" data-row="2" data-column="7" aria-label="Walkway, row 2 column 7" tabindex="-1"></button>
+
+              <button class="expert-cell expert-switch expert-switch-forge" type="button" data-switch="forge" data-order="1" data-controls="amber rose" data-row="3" data-column="1" aria-label="Forge switch, controls Amber and Rose" aria-pressed="false" aria-disabled="true" tabindex="-1">
+                <span class="expert-switch-index">SWITCH 01</span><strong>FORGE</strong><span class="expert-switch-controls">AMBER + ROSE</span><span class="expert-switch-state">OFF</span>
+              </button>
+              <button class="expert-cell expert-floor expert-floor-bottom-two" type="button" data-row="3" data-column="2" aria-label="Walkway, row 3 column 2" tabindex="-1"></button>
+              <button class="expert-cell expert-switch expert-switch-tide" type="button" data-switch="tide" data-order="2" data-controls="cyan cobalt" data-row="3" data-column="3" aria-label="Tide switch, controls Cyan and Cobalt" aria-pressed="false" aria-disabled="true" tabindex="-1">
+                <span class="expert-switch-index">SWITCH 02</span><strong>TIDE</strong><span class="expert-switch-controls">CYAN + COBALT</span><span class="expert-switch-state">OFF</span>
+              </button>
+              <button class="expert-cell expert-floor expert-floor-bottom-four" type="button" data-row="3" data-column="4" aria-label="Walkway, row 3 column 4" tabindex="-1"></button>
+              <button class="expert-cell expert-switch expert-switch-prism" type="button" data-switch="prism" data-order="3" data-controls="jade violet" data-row="3" data-column="5" aria-label="Prism switch, controls Jade and Violet" aria-pressed="false" aria-disabled="true" tabindex="-1">
+                <span class="expert-switch-index">SWITCH 03</span><strong>PRISM</strong><span class="expert-switch-controls">JADE + VIOLET</span><span class="expert-switch-state">OFF</span>
+              </button>
+              <button class="expert-cell expert-floor expert-floor-bottom-six" type="button" data-row="3" data-column="6" aria-label="Walkway, row 3 column 6" tabindex="-1"></button>
+              <button class="expert-cell expert-switch expert-switch-gate" type="button" data-switch="gate" data-order="4" data-controls="exit" data-row="3" data-column="7" aria-label="Gate switch, controls Exit" aria-pressed="false" aria-disabled="true" tabindex="-1">
+                <span class="expert-switch-index">SWITCH 04</span><strong>GATE</strong><span class="expert-switch-controls">EXIT</span><span class="expert-switch-state">OFF</span>
+              </button>
+            </div>
+
+            <div class="expert-clue-markers" aria-label="Hidden vault clues">
+              <button class="expert-clue-marker expert-clue-marker-switches" type="button" data-clue="switch-order" data-reveals="amber cyan" aria-label="Inspect the etched switch diagram" aria-expanded="false" aria-controls="expert-clue-amber expert-clue-cyan"><span aria-hidden="true">⌕</span></button>
+              <button class="expert-clue-marker expert-clue-marker-lamps" type="button" data-clue="lamp-order" data-reveals="rose jade" aria-label="Inspect the scratched lamp sequence" aria-expanded="false" aria-controls="expert-clue-rose expert-clue-jade"><span aria-hidden="true">⌕</span></button>
+              <button class="expert-clue-marker expert-clue-marker-barriers" type="button" data-clue="barrier-route" data-reveals="violet cobalt" aria-label="Inspect the warning beside the laser barriers" aria-expanded="false" aria-controls="expert-clue-violet expert-clue-cobalt"><span aria-hidden="true">⌕</span></button>
+              <button class="expert-clue-marker expert-clue-marker-exit" type="button" data-clue="final-lamp" data-reveals="exit" aria-label="Inspect the inscription near the vault exit" aria-expanded="false" aria-controls="expert-clue-exit"><span aria-hidden="true">⌕</span></button>
+            </div>
+
+            <div class="expert-player-panel">
+              <div class="expert-progress">
+                <span class="player-label">PATTERN LIT</span>
+                <div class="expert-progress-track" role="progressbar" aria-label="Lamps activated in the Level 4 pattern" aria-valuemin="0" aria-valuemax="7" aria-valuenow="0">
+                  <span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+                </div>
+                <strong class="expert-progress-count">0 <span>/ 7</span></strong>
+              </div>
+              <div class="expert-time-budget" role="timer" aria-label="Level 4 time remaining">
+                <span class="player-label">TIME LEFT</span><strong class="expert-time-remaining" aria-live="off">1:00</strong>
+              </div>
+              <div class="expert-move-budget" role="status" aria-label="Level 4 moves remaining">
+                <span class="player-label">MOVES LEFT</span><strong><span class="expert-moves-remaining" aria-live="polite">32</span><span class="expert-moves-total">/ 32</span></strong>
+              </div>
+              <button class="expert-confirm-button" type="button" disabled>Confirm sequence</button>
+              <button class="expert-reset-button" type="button">Reset puzzle</button>
+            </div>
+          </div>
+
+          <aside class="expert-instructions" aria-labelledby="expert-instructions-title">
+            <div class="expert-notes-heading"><span class="board-status-dot"></span> LEVEL 04 FIELD NOTES</div>
+            <div class="expert-notes-body">
+              <p class="panel-kicker">ROUTE + FREQUENCY</p>
+              <h3 id="expert-instructions-title">Break the vault circuit.</h3>
+              <div class="expert-clue-log-heading"><p class="panel-kicker">DISCOVERED CLUES</p><span class="expert-clue-count">0 / 4 FOUND</span></div>
+              <p class="expert-clue-search-hint">Search the four inscriptions to reveal circuit connections. Each cleared stage reveals the next lamp-order clue.</p>
+              <ol class="expert-clues" aria-label="Discovered Level 4 clues" aria-live="polite">
+                <li class="expert-clue" id="expert-clue-jade" data-order="4" data-lamp="jade" hidden><span aria-hidden="true">⌁</span><p>Prism connects Jade and Violet.</p></li>
+                <li class="expert-clue" id="expert-clue-amber" data-order="1" data-lamp="amber" hidden><span aria-hidden="true">⌁</span><p>Forge controls Amber and Rose. Activate Forge, Tide, Prism, then Gate.</p></li>
+                <li class="expert-clue" id="expert-clue-cobalt" data-order="6" data-lamp="cobalt" hidden><span aria-hidden="true">⌁</span><p>Tide controls both Cyan and Cobalt.</p></li>
+                <li class="expert-clue" id="expert-clue-exit" data-order="7" data-lamp="exit" hidden><span aria-hidden="true">⌁</span><p>Gate powers Exit; the middle-row laser tiles cannot be crossed.</p></li>
+                <li class="expert-clue" id="expert-clue-violet" data-order="5" data-lamp="violet" hidden><span aria-hidden="true">⌁</span><p>Keep to open columns to pass the laser barriers.</p></li>
+                <li class="expert-clue" id="expert-clue-cyan" data-order="2" data-lamp="cyan" hidden><span aria-hidden="true">⌁</span><p>Tide connects to Cyan and Cobalt.</p></li>
+                <li class="expert-clue" id="expert-clue-rose" data-order="3" data-lamp="rose" hidden><span aria-hidden="true">⌁</span><p>Forge routes power to both Amber and Rose.</p></li>
+              </ol>
+              <div class="expert-stage-log">
+                <div class="expert-stage-log-heading"><p class="panel-kicker">LAMP SEQUENCE STAGES</p><span class="expert-stage-count">LOCKED</span></div>
+                <p class="expert-stage-progress" aria-live="polite">Find all four inscriptions to reveal the first stage clue.</p>
+                <ol class="expert-stage-clues" aria-label="Unlocked lamp sequence stage clues" aria-live="polite">
+                  <li class="expert-stage-clue" data-stage="1" data-through="2" hidden><span>STAGE 01</span><p>Activate Amber, then Cyan.</p></li>
+                  <li class="expert-stage-clue" data-stage="2" data-through="4" hidden><span>STAGE 02</span><p>Next, activate Rose, then Jade.</p></li>
+                  <li class="expert-stage-clue" data-stage="3" data-through="7" hidden><span>STAGE 03</span><p>Finish with Violet, Cobalt, then Exit.</p></li>
+                </ol>
+              </div>
+              <p class="expert-instruction-hint">You have 32 moves and 60 seconds. Each arrow and new switch or lamp activation costs a move; clues, repeated switches, and blocked laser attempts are free. The shortest successful route uses all 32 moves.</p>
+            </div>
+            <div class="expert-feedback" role="status" aria-live="polite">Find all four clues. Complete each revealed lamp stage to unlock the next one.</div>
+          </aside>
+        </div>
+
+        <div class="level-four-result" hidden role="status" aria-live="polite" aria-labelledby="level-four-result-title">
+          <span class="level-four-result-icon" aria-hidden="true">✦</span>
+          <div>
+            <p class="panel-kicker">VAULT OPEN</p>
+            <h3 id="level-four-result-title">Expert challenge complete!</h3>
+            <p class="level-four-result-summary">All seven lamps are confirmed.</p>
+          </div>
+          <a class="level-five-link" href="#master-challenge">Final Master Challenge unlocked <span aria-hidden="true">→</span></a>
+        </div>
+      </section>
+
+      <section class="level-four-section master-challenge-section" id="master-challenge" aria-labelledby="master-challenge-title" hidden>
+        <div class="level-four-heading">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-line"></span> LEVEL 05 <span class="heading-divider">/</span> FINAL MASTER CHALLENGE</p>
+            <h2 id="master-challenge-title">Unseal the <span>Prism Core.</span></h2>
+          </div>
+          <p>Find hidden circuit clues, route around the barriers, sequence three switches, then light all five lamps across three stages.</p>
+        </div>
+
+        <div class="level-four-layout master-layout">
+          <div class="expert-board master-board">
+            <div class="expert-board-heading">
+              <span><span class="board-status-dot"></span> PRISM CORE</span>
+              <span>5 LAMPS · 3 SWITCHES · 2 BARRIERS</span>
+            </div>
+            <div class="expert-grid master-grid" role="group" aria-label="Final master challenge grid. Use arrow keys to move around blocked laser tiles. Activate focused switches and lamps with Enter or Space.">
+              <button class="expert-cell master-lamp master-lamp-amber" type="button" data-lamp="amber" data-order="1" data-row="1" data-column="1" aria-label="Amber lamp, sequence position 1" aria-pressed="false" aria-disabled="true" tabindex="-1">
+                <span class="expert-lamp-icon" aria-hidden="true"></span><strong>AMBER</strong><span class="expert-lamp-number">01</span><span class="expert-lamp-state">OFF</span>
+              </button>
+              <button class="expert-cell master-lamp master-lamp-cyan" type="button" data-lamp="cyan" data-order="2" data-row="1" data-column="2" aria-label="Cyan lamp, sequence position 2" aria-pressed="false" aria-disabled="true" tabindex="-1">
+                <span class="expert-lamp-icon" aria-hidden="true"></span><strong>CYAN</strong><span class="expert-lamp-number">02</span><span class="expert-lamp-state">OFF</span>
+              </button>
+              <button class="expert-cell master-lamp master-lamp-jade" type="button" data-lamp="jade" data-order="3" data-row="1" data-column="3" aria-label="Jade lamp, sequence position 3" aria-pressed="false" aria-disabled="true" tabindex="-1">
+                <span class="expert-lamp-icon" aria-hidden="true"></span><strong>JADE</strong><span class="expert-lamp-number">03</span><span class="expert-lamp-state">OFF</span>
+              </button>
+              <button class="expert-cell master-lamp master-lamp-violet" type="button" data-lamp="violet" data-order="4" data-row="1" data-column="4" aria-label="Violet lamp, sequence position 4" aria-pressed="false" aria-disabled="true" tabindex="-1">
+                <span class="expert-lamp-icon" aria-hidden="true"></span><strong>VIOLET</strong><span class="expert-lamp-number">04</span><span class="expert-lamp-state">OFF</span>
+              </button>
+              <button class="expert-cell master-lamp master-lamp-exit" type="button" data-lamp="exit" data-order="5" data-row="1" data-column="5" aria-label="Exit lamp, sequence position 5" aria-pressed="false" aria-disabled="true" tabindex="-1">
+                <span class="expert-lamp-icon" aria-hidden="true"></span><strong>EXIT</strong><span class="expert-lamp-number">05</span><span class="expert-lamp-state">OFF</span>
+              </button>
+
+              <button class="expert-cell master-floor master-floor-middle-one" type="button" data-row="2" data-column="1" aria-label="Walkway, row 2 column 1" tabindex="-1"></button>
+              <div class="master-obstacle master-obstacle-two" data-row="2" data-column="2" role="img" aria-label="Blocked prism barrier, row 2 column 2"><span>LASER</span></div>
+              <button class="expert-cell master-floor master-floor-middle-three" type="button" data-row="2" data-column="3" aria-label="Walkway, row 2 column 3" tabindex="-1"></button>
+              <div class="master-obstacle master-obstacle-four" data-row="2" data-column="4" role="img" aria-label="Blocked prism barrier, row 2 column 4"><span>LASER</span></div>
+              <button class="expert-cell master-floor master-floor-middle-five" type="button" data-row="2" data-column="5" aria-label="Walkway, row 2 column 5" tabindex="-1"></button>
+
+              <button class="expert-cell master-switch master-switch-beacon" type="button" data-switch="beacon" data-order="1" data-controls="amber violet" data-row="3" data-column="1" aria-label="Beacon switch, controls Amber and Violet" aria-pressed="false" aria-disabled="true" tabindex="-1">
+                <span class="expert-switch-index">SWITCH 01</span><strong>BEACON</strong><span class="expert-switch-controls">AMBER + VIOLET</span><span class="expert-switch-state">OFF</span>
+              </button>
+              <button class="expert-cell master-floor master-floor-bottom-two" type="button" data-row="3" data-column="2" aria-label="Walkway, row 3 column 2" tabindex="-1"></button>
+              <button class="expert-cell master-switch master-switch-current" type="button" data-switch="current" data-order="2" data-controls="cyan jade" data-row="3" data-column="3" aria-label="Current switch, controls Cyan and Jade" aria-pressed="false" aria-disabled="true" tabindex="-1">
+                <span class="expert-switch-index">SWITCH 02</span><strong>CURRENT</strong><span class="expert-switch-controls">CYAN + JADE</span><span class="expert-switch-state">OFF</span>
+              </button>
+              <button class="expert-cell master-floor master-floor-bottom-four" type="button" data-row="3" data-column="4" aria-label="Walkway, row 3 column 4" tabindex="-1"></button>
+              <button class="expert-cell master-switch master-switch-crown" type="button" data-switch="crown" data-order="3" data-controls="exit" data-row="3" data-column="5" aria-label="Crown switch, controls Exit" aria-pressed="false" aria-disabled="true" tabindex="-1">
+                <span class="expert-switch-index">SWITCH 03</span><strong>CROWN</strong><span class="expert-switch-controls">EXIT</span><span class="expert-switch-state">OFF</span>
+              </button>
+            </div>
+
+            <div class="master-clue-markers" aria-label="Hidden Prism Core clues">
+              <button class="master-clue-marker" type="button" data-clue="master-circuit" aria-label="Inspect the hidden switch diagram" aria-expanded="false" aria-controls="master-clue-circuit"><span aria-hidden="true">⌕</span></button>
+              <button class="master-clue-marker" type="button" data-clue="master-barriers" aria-label="Inspect the markings beside the barriers" aria-expanded="false" aria-controls="master-clue-barriers"><span aria-hidden="true">⌕</span></button>
+              <button class="master-clue-marker" type="button" data-clue="master-sequence" aria-label="Inspect the concealed switch-order inscription" aria-expanded="false" aria-controls="master-clue-sequence"><span aria-hidden="true">⌕</span></button>
+            </div>
+
+            <div class="expert-player-panel master-player-panel">
+              <div class="expert-progress">
+                <span class="player-label">PATTERN LIT</span>
+                <div class="expert-progress-track" role="progressbar" aria-label="Lamps activated in the final master pattern" aria-valuemin="0" aria-valuemax="5" aria-valuenow="0">
+                  <span></span><span></span><span></span><span></span><span></span>
+                </div>
+                <strong class="expert-progress-count">0 <span>/ 5</span></strong>
+              </div>
+              <div class="expert-time-budget" role="timer" aria-label="Final master challenge time remaining">
+                <span class="player-label">TIME LEFT</span><strong class="master-time-remaining" aria-live="off">1:00</strong>
+              </div>
+              <div class="expert-move-budget" role="status" aria-label="Final master challenge moves remaining">
+                <span class="player-label">MOVES LEFT</span><strong><span class="master-moves-remaining" aria-live="polite">23</span><span class="expert-moves-total">/ 23</span></strong>
+              </div>
+              <button class="expert-confirm-button master-confirm-button" type="button" disabled>Confirm sequence</button>
+              <button class="expert-reset-button master-reset-button" type="button">Reset puzzle</button>
+            </div>
+          </div>
+
+          <aside class="expert-instructions master-instructions" aria-labelledby="master-instructions-title">
+            <div class="expert-notes-heading"><span class="board-status-dot"></span> FINAL FIELD NOTES</div>
+            <div class="expert-notes-body">
+              <p class="panel-kicker">CIRCUIT + SEQUENCE</p>
+              <h3 id="master-instructions-title">Bring the Prism Core online.</h3>
+              <div class="master-clue-log-heading"><p class="panel-kicker">DISCOVERED CLUES</p><span class="master-clue-count">0 / 3 FOUND</span></div>
+              <p class="master-clue-search-hint">Search all three hidden inscriptions to unlock the first sequence stage.</p>
+              <ol class="master-clues" aria-label="Discovered Prism Core clues" aria-live="polite">
+                <li class="master-clue" id="master-clue-circuit" hidden><span aria-hidden="true">⌁</span><p>Beacon powers Amber and Violet; Current powers Cyan and Jade; Crown powers Exit.</p></li>
+                <li class="master-clue" id="master-clue-barriers" hidden><span aria-hidden="true">⌁</span><p>The laser barriers block columns two and four. Cross the middle passage at columns one, three, or five.</p></li>
+                <li class="master-clue" id="master-clue-sequence" hidden><span aria-hidden="true">⌁</span><p>Activate Beacon, Current, then Crown. The lamp sequence is revealed one stage at a time.</p></li>
+              </ol>
+              <div class="master-stage-log">
+                <div class="master-stage-log-heading"><p class="panel-kicker">MASTER SEQUENCE STAGES</p><span class="master-stage-count">LOCKED</span></div>
+                <p class="master-stage-progress" aria-live="polite">Find all three inscriptions to reveal the first stage clue.</p>
+                <ol class="master-stage-clues" aria-label="Unlocked master sequence stage clues" aria-live="polite">
+                  <li class="master-stage-clue" data-stage="1" data-through="2" hidden><span>STAGE 01</span><p>Begin with Amber, then Cyan.</p></li>
+                  <li class="master-stage-clue" data-stage="2" data-through="4" hidden><span>STAGE 02</span><p>Next, activate Jade, then Violet.</p></li>
+                  <li class="master-stage-clue" data-stage="3" data-through="5" hidden><span>STAGE 03</span><p>Finish with the Exit lamp.</p></li>
+                </ol>
+              </div>
+              <p class="expert-instruction-hint master-instruction-hint">You have 23 moves and 60 seconds. Each arrow and new switch or lamp activation costs a move; clues and blocked laser attempts are free. The shortest successful route uses all 23 moves.</p>
+            </div>
+            <div class="master-feedback" role="status" aria-live="polite">Find the three clues, then complete each revealed lamp stage.</div>
+          </aside>
+        </div>
+
+        <div class="master-result" hidden role="status" aria-live="polite" aria-labelledby="master-result-title">
+          <span class="level-four-result-icon" aria-hidden="true">✦</span>
+          <div>
+            <p class="panel-kicker">FINAL GAME RESULT</p>
+            <h3 id="master-result-title">Victory!</h3>
+            <div class="master-victory-stats" aria-label="Final game score and status">
+              <div class="master-victory-stat"><span>FINAL SCORE</span><strong class="master-final-score">0 / 500</strong></div>
+              <div class="master-victory-stat"><span>LEVELS COMPLETE</span><strong class="master-completed-count">0 / 5</strong></div>
+              <div class="master-victory-stat"><span>GAME STATUS</span><strong class="master-game-status">IN PROGRESS</strong></div>
+            </div>
+            <p class="master-completed-levels">Completed levels: none yet.</p>
+            <p class="master-result-summary">Complete every level to claim your victory.</p>
+            <p class="master-attempt-summary"></p>
           </div>
         </div>
       </section>
