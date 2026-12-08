@@ -160,6 +160,10 @@
                 </div>
                 <strong class="progress-count">0 <span>/ 3</span></strong>
               </div>
+              <div class="move-budget" role="status" aria-label="Moves remaining">
+                <span class="player-label">MOVES LEFT</span>
+                <strong><span class="moves-remaining" aria-live="polite">5</span><span class="moves-total">/ 5</span></strong>
+              </div>
               <button class="reset-button" type="button">Reset room</button>
             </div>
           </div>
@@ -181,7 +185,7 @@
                 <li class="clue-entry" id="clue-entry-ember-follows" data-clue-entry="ember-follows" hidden><span>02</span><p>The Ember lamp follows the Moon.</p></li>
                 <li class="clue-entry" id="clue-entry-exit-last" data-clue-entry="exit-last" hidden><span>03</span><p>The Exit lamp is the last to shine.</p></li>
               </ol>
-              <p class="panel-help">Select a lamp to activate it. Choose the wrong one and you’ll need to start the sequence again.</p>
+              <p class="panel-help">You have 5 moves. Each lamp selection uses one; clue inspections are free. Wrong picks reset the sequence.</p>
               <div class="panel-tip"><span aria-hidden="true">✦</span> You can use your keyboard, too.</div>
             </div>
             <div class="game-feedback" role="status" aria-live="polite">Inspect the room clues, then activate the lamps in order.</div>
@@ -294,7 +298,7 @@
             <p class="eyebrow"><span class="eyebrow-line"></span> LEVEL 02 <span class="heading-divider">/</span> SWITCH CHALLENGES</p>
             <h2 id="level-two-title">Power the <span>right lamps.</span></h2>
           </div>
-          <p>New room, new controls. Each switch is wired to a different lamp.</p>
+          <p>New room, new controls. Lamps respond to specific combinations of switches.</p>
         </div>
 
         <div class="level-two-layout">
@@ -306,50 +310,71 @@
             <div class="relay-grid">
               <article class="relay-card relay-moon">
                 <div class="relay-card-top">
-                  <span class="relay-number">01 / CIRCUIT</span>
-                  <span class="relay-output-dot" aria-hidden="true"></span>
+                  <span class="relay-number">01 / SWITCH</span>
+                  <span class="relay-status-dot" aria-hidden="true"></span>
                 </div>
-                <h3>Lunar relay</h3>
-                <p class="relay-mapping">CONTROLS <strong>MOON LAMP</strong></p>
-                <div class="relay-output"><span class="output-bulb" aria-hidden="true"></span><span>MOON</span><span class="output-state">OFF</span></div>
-                <button class="relay-switch relay-switch-moon" type="button" data-relay="moon" aria-label="Lunar switch, controls Moon lamp" aria-pressed="false">
+                <h3>Lunar switch</h3>
+                <p class="relay-mapping">ACTIVATE <strong>FIRST</strong></p>
+                <button class="relay-switch relay-switch-moon" type="button" data-relay="moon" aria-label="Lunar switch" aria-pressed="false">
                   <span class="switch-track" aria-hidden="true"><i></i></span><span class="switch-state">OFF</span>
                 </button>
               </article>
 
               <article class="relay-card relay-ember">
                 <div class="relay-card-top">
-                  <span class="relay-number">02 / CIRCUIT</span>
-                  <span class="relay-output-dot" aria-hidden="true"></span>
+                  <span class="relay-number">02 / SWITCH</span>
+                  <span class="relay-status-dot" aria-hidden="true"></span>
                 </div>
-                <h3>Ember relay</h3>
-                <p class="relay-mapping">CONTROLS <strong>EMBER LAMP</strong></p>
-                <div class="relay-output"><span class="output-bulb" aria-hidden="true"></span><span>EMBER</span><span class="output-state">OFF</span></div>
-                <button class="relay-switch relay-switch-ember" type="button" data-relay="ember" aria-label="Ember switch, controls Ember lamp" aria-pressed="false">
+                <h3>Ember switch</h3>
+                <p class="relay-mapping">ACTIVATE <strong>SECOND</strong></p>
+                <button class="relay-switch relay-switch-ember" type="button" data-relay="ember" aria-label="Ember switch" aria-pressed="false">
                   <span class="switch-track" aria-hidden="true"><i></i></span><span class="switch-state">OFF</span>
                 </button>
               </article>
 
               <article class="relay-card relay-exit">
                 <div class="relay-card-top">
-                  <span class="relay-number">03 / CIRCUIT</span>
-                  <span class="relay-output-dot" aria-hidden="true"></span>
+                  <span class="relay-number">03 / SWITCH</span>
+                  <span class="relay-status-dot" aria-hidden="true"></span>
                 </div>
-                <h3>Exit relay</h3>
-                <p class="relay-mapping">CONTROLS <strong>EXIT LAMP</strong></p>
-                <div class="relay-output"><span class="output-bulb" aria-hidden="true"></span><span>EXIT</span><span class="output-state">OFF</span></div>
-                <button class="relay-switch relay-switch-exit" type="button" data-relay="exit" aria-label="Exit switch, controls Exit lamp" aria-pressed="false">
+                <h3>Exit switch</h3>
+                <p class="relay-mapping">ACTIVATE <strong>THIRD</strong></p>
+                <button class="relay-switch relay-switch-exit" type="button" data-relay="exit" aria-label="Exit switch" aria-pressed="false">
                   <span class="switch-track" aria-hidden="true"><i></i></span><span class="switch-state">OFF</span>
                 </button>
               </article>
             </div>
+            <div class="lamp-combination-board">
+              <div class="combination-board-heading"><span>LAMP OUTPUTS</span><span>REQUIRES EVERY SWITCH SHOWN</span></div>
+              <div class="combination-grid">
+                <div class="combination-output combination-moon" data-combination-lamp="moon" data-requires="moon ember" role="img" aria-label="Moon lamp, off; requires Lunar and Ember switches">
+                  <span class="combination-indicator" aria-hidden="true"></span>
+                  <span class="combination-details"><strong>MOON</strong><span>LUNAR + EMBER</span></span>
+                  <span class="combination-status">OFF</span>
+                </div>
+                <div class="combination-output combination-ember" data-combination-lamp="ember" data-requires="ember exit" role="img" aria-label="Ember lamp, off; requires Ember and Exit switches">
+                  <span class="combination-indicator" aria-hidden="true"></span>
+                  <span class="combination-details"><strong>EMBER</strong><span>EMBER + EXIT</span></span>
+                  <span class="combination-status">OFF</span>
+                </div>
+                <div class="combination-output combination-exit" data-combination-lamp="exit" data-requires="moon ember exit" role="img" aria-label="Exit lamp, off; requires Lunar, Ember, and Exit switches">
+                  <span class="combination-indicator" aria-hidden="true"></span>
+                  <span class="combination-details"><strong>EXIT</strong><span>LUNAR + EMBER + EXIT</span></span>
+                  <span class="combination-status">OFF</span>
+                </div>
+              </div>
+            </div>
             <div class="switch-player-panel">
               <div class="switch-progress">
-                <span class="player-label">CIRCUITS POWERED</span>
-                <div class="switch-progress-track" role="progressbar" aria-label="Circuits powered" aria-valuemin="0" aria-valuemax="3" aria-valuenow="0">
+                <span class="player-label">SWITCHES ACTIVATED</span>
+                <div class="switch-progress-track" role="progressbar" aria-label="Switches activated" aria-valuemin="0" aria-valuemax="3" aria-valuenow="0">
                   <span></span><span></span><span></span>
                 </div>
                 <strong class="switch-progress-count">0 <span>/ 3</span></strong>
+              </div>
+              <div class="switch-move-budget" role="status" aria-label="Moves remaining">
+                <span class="player-label">MOVES LEFT</span>
+                <strong><span class="switch-moves-remaining" aria-live="polite">5</span><span class="moves-total">/ 5</span></strong>
               </div>
               <button class="switch-reset-button" type="button">Reset switches</button>
             </div>
@@ -358,16 +383,35 @@
           <aside class="switch-instructions" aria-labelledby="switch-instructions-title">
             <div class="switch-notes-heading"><span class="board-status-dot"></span> LEVEL 02 FIELD NOTES</div>
             <div class="switch-notes-body">
-              <p class="panel-kicker">WHAT'S NEW</p>
-              <h3 id="switch-instructions-title">Switches power the lamps.</h3>
-              <p>Each relay controls the lamp named on its panel. Turn the switches on in the order the clue describes.</p>
+              <p class="panel-kicker">COMBINATION CHALLENGE</p>
+              <h3 id="switch-instructions-title">Bring the circuits together.</h3>
+              <p>Activate Lunar, Ember, then Exit. Lamps light only when every switch in their combination is on.</p>
               <div class="panel-rule"></div>
-              <p class="panel-kicker">CLUE FOUND</p>
-              <blockquote>“Wake the Moon first. Let Ember follow. Save the Exit for last.”</blockquote>
-              <p class="switch-instruction-hint">Choose the wrong relay and the circuit sequence resets. Try again from the first clue.</p>
+              <p class="panel-kicker">CIRCUIT CLUE</p>
+              <blockquote>“Moon needs Lunar + Ember. Ember needs Ember + Exit. Exit needs all three switches.”</blockquote>
+              <p class="switch-instruction-hint">You have 5 moves. Each switch selection uses one; reading the clue is free. Wrong picks reset the combination.</p>
             </div>
-            <div class="switch-feedback" role="status" aria-live="polite">Read the clue, then activate the Lunar relay.</div>
+            <div class="switch-feedback" role="status" aria-live="polite">Read the clue, then activate the Lunar switch.</div>
           </aside>
+        </div>
+
+        <div class="level-two-result" hidden role="status" aria-live="polite" aria-labelledby="level-two-result-title">
+          <span class="level-two-result-icon" aria-hidden="true">✓</span>
+          <div class="level-two-result-copy">
+            <p class="panel-kicker">FINAL RESULT</p>
+            <h3 id="level-two-result-title">Level 2 complete!</h3>
+            <p class="level-two-result-summary">All three lamps are powered.</p>
+          </div>
+          <a class="level-three-link" href="#level-three">Level 3 unlocked <span aria-hidden="true">→</span></a>
+        </div>
+      </section>
+
+      <section class="level-three-section" id="level-three" aria-labelledby="level-three-title" hidden>
+        <div class="level-three-card">
+          <p class="eyebrow"><span class="eyebrow-line"></span> LEVEL 03 <span class="heading-divider">/</span> UNLOCKED</p>
+          <h2 id="level-three-title">The next room <span>is yours.</span></h2>
+          <p>You completed the switch challenge. Level 3 is now unlocked and ready for your next sequence.</p>
+          <span class="level-three-status"><span class="status-dot"></span> ACCESS GRANTED</span>
         </div>
       </section>
     </main>
